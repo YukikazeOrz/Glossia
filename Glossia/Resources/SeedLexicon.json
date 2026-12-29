@@ -1,0 +1,1565 @@
+[
+  {
+    "word": "ephemeral",
+    "phoneticUS": "/ɪˈfem.ɚ.əl/",
+    "phoneticUK": "/ɪˈfem.ər.əl/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C1",
+    "deck": "C1–C2 Core",
+    "senses": [
+      {
+        "id": "ephemeral-adj-1",
+        "partOfSpeech": "adjective",
+        "register": "formal",
+        "definition": "Lasting for a very short time; quickly fading or passing out of existence.",
+        "learnerParaphrase": "Something so brief that it feels like it exists only for a day or a fleeting moment.",
+        "examples": [
+          "Viral fame on social platforms is intense yet notoriously ephemeral.",
+          "Cherry blossoms remind visitors of the ephemeral beauty of spring."
+        ],
+        "synonyms": ["transient", "fleeting", "evanescent", "momentary"],
+        "antonyms": ["perennial", "enduring", "permanent"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "transient",
+        "distinction": "Transient emphasizes passing through or moving on (such as a transient population or pain), whereas ephemeral stresses delicate, poetic brevity."
+      },
+      {
+        "comparedWord": "fleeting",
+        "distinction": "Fleeting often describes impressions, glances, or emotions that vanish in seconds; ephemeral suits trends, art, or natural phenomena."
+      }
+    ],
+    "collocations": [
+      "ephemeral nature",
+      "ephemeral beauty",
+      "ephemeral fame",
+      "ephemeral trend"
+    ],
+    "etymology": {
+      "originLanguage": "Greek",
+      "rootBreakdown": "epi- (upon, for) + hēmera (day)",
+      "story": "Originally used in medicine and botany for fevers or flowers that lasted only a single day."
+    },
+    "wordFamily": ["ephemerally", "ephemerality", "ephemera"],
+    "source": "Curated"
+  },
+  {
+    "word": "transient",
+    "phoneticUS": "/ˈtræn.ʃənt/",
+    "phoneticUK": "/ˈtræn.zi.ənt/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C1",
+    "deck": "C1–C2 Core",
+    "senses": [
+      {
+        "id": "transient-adj-1",
+        "partOfSpeech": "adjective",
+        "register": "formal",
+        "definition": "Lasting only for a short period; temporary and not permanent.",
+        "learnerParaphrase": "Here briefly on its way somewhere else — temporary rather than settled.",
+        "examples": [
+          "The medication caused only mild, transient drowsiness during the first week.",
+          "University towns often experience a large transient population each autumn."
+        ],
+        "synonyms": ["ephemeral", "temporary", "fleeting", "passing"],
+        "antonyms": ["permanent", "perpetual", "abiding"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "ephemeral",
+        "distinction": "Use transient in technical, medical, or demographic contexts (transient spike, transient symptoms); use ephemeral for cultural or aesthetic transience."
+      }
+    ],
+    "collocations": [
+      "transient effect",
+      "transient population",
+      "transient phase",
+      "transient sensation"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "trans- (across) + ire (to go)",
+      "story": "Comes from Latin transiens, literally 'going across', capturing the sense of passing through without staying."
+    },
+    "wordFamily": ["transiently", "transience", "transition"],
+    "source": "Curated"
+  },
+  {
+    "word": "ubiquitous",
+    "phoneticUS": "/juːˈbɪk.wɪ.təs/",
+    "phoneticUK": "/juːˈbɪk.wɪ.təs/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C1",
+    "deck": "C1–C2 Core",
+    "senses": [
+      {
+        "id": "ubiquitous-adj-1",
+        "partOfSpeech": "adjective",
+        "register": "formal",
+        "definition": "Present, appearing, or found everywhere at the same time.",
+        "learnerParaphrase": "So common that you see it on every corner or in every conversation.",
+        "examples": [
+          "Contactless payment terminals have become ubiquitous across major cities.",
+          "Coffee shops are so ubiquitous in the neighborhood that two often share a block."
+        ],
+        "synonyms": ["omnipresent", "pervasive", "universal", "everywhere"],
+        "antonyms": ["rare", "scarce", "sporadic"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "pervasive",
+        "distinction": "Pervasive often carries a subtle or unwelcome spreading quality (a pervasive sense of unease), while ubiquitous neutrally notes that something appears everywhere."
+      },
+      {
+        "comparedWord": "omnipresent",
+        "distinction": "Omnipresent sounds grander or more absolute; ubiquitous is the idiomatic choice for everyday technology, habits, and cultural fixtures."
+      }
+    ],
+    "collocations": [
+      "become ubiquitous",
+      "ubiquitous presence",
+      "ubiquitous technology",
+      "seemingly ubiquitous"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "ubique (everywhere) + -ous (full of)",
+      "story": "Entered English in the 19th century via the noun ubiquity, originally a theological term for being everywhere at once."
+    },
+    "wordFamily": ["ubiquity", "ubiquitously"],
+    "source": "Curated"
+  },
+  {
+    "word": "pervasive",
+    "phoneticUS": "/pɚˈveɪ.sɪv/",
+    "phoneticUK": "/pəˈveɪ.sɪv/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C1",
+    "deck": "C1–C2 Core",
+    "senses": [
+      {
+        "id": "pervasive-adj-1",
+        "partOfSpeech": "adjective",
+        "register": "formal",
+        "definition": "Spreading widely throughout an area, culture, or group of people, especially an influence or unwelcome feeling.",
+        "learnerParaphrase": "Seeping into every layer of an environment so that nothing stays untouched by it.",
+        "examples": [
+          "A pervasive skepticism toward institutions shaped the entire election cycle.",
+          "Microplastics have become a pervasive contaminant in marine ecosystems."
+        ],
+        "synonyms": ["ubiquitous", "widespread", "prevalent", "rife"],
+        "antonyms": ["localized", "contained", "isolated"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "ubiquitous",
+        "distinction": "Ubiquitous refers to visible things appearing everywhere; pervasive describes moods, biases, or influences that soak into a whole system."
+      }
+    ],
+    "collocations": [
+      "pervasive influence",
+      "pervasive sense of",
+      "pervasive problem",
+      "pervasive bias"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "per- (through) + vadere (to go)",
+      "story": "Related to the verb pervade — literally to walk or spread completely through something."
+    },
+    "wordFamily": ["pervade", "pervasively", "pervasiveness"],
+    "source": "Curated"
+  },
+  {
+    "word": "nuance",
+    "phoneticUS": "/ˈnuː.ɑːns/",
+    "phoneticUK": "/ˈnjuː.ɑːns/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C1",
+    "deck": "C1–C2 Core",
+    "senses": [
+      {
+        "id": "nuance-n-1",
+        "partOfSpeech": "noun",
+        "register": "neutral",
+        "definition": "A subtle difference in or shade of meaning, expression, tone, or feeling.",
+        "learnerParaphrase": "The delicate shade of difference that separates two seemingly similar words or ideas.",
+        "examples": [
+          "Reading English definitions directly trains your ear to catch every nuance of register.",
+          "Automated summaries often flatten the nuance of a carefully argued essay."
+        ],
+        "synonyms": ["subtlety", "gradation", "shade", "refinement"],
+        "antonyms": ["bluntness", "oversimplification"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "subtlety",
+        "distinction": "Subtlety can mean cleverness or delicacy in general; nuance specifically points to fine distinctions in meaning, color, or tone."
+      }
+    ],
+    "collocations": [
+      "subtle nuance",
+      "capture the nuance",
+      "nuances of meaning",
+      "nuanced argument"
+    ],
+    "etymology": {
+      "originLanguage": "French",
+      "rootBreakdown": "nuer (to shade) from Latin nubes (cloud)",
+      "story": "Originally referred to subtle shifts in color, like light changing across clouds, before expanding to language and music."
+    },
+    "wordFamily": ["nuanced"],
+    "source": "Curated"
+  },
+  {
+    "word": "pragmatic",
+    "phoneticUS": "/præɡˈmæt.ɪk/",
+    "phoneticUK": "/præɡˈmæt.ɪk/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C1",
+    "deck": "C1–C2 Core",
+    "senses": [
+      {
+        "id": "pragmatic-adj-1",
+        "partOfSpeech": "adjective",
+        "register": "neutral",
+        "definition": "Dealing with problems sensibly and realistically in a way based on practical rather than theoretical considerations.",
+        "learnerParaphrase": "Focused on what actually works in the real world rather than pursuing abstract perfection.",
+        "examples": [
+          "The engineering lead took a pragmatic approach, shipping a clean MVP before optimizing edge cases.",
+          "Voters often prefer pragmatic compromises over rigid ideological purity."
+        ],
+        "synonyms": ["practical", "realistic", "matter-of-fact", "sensible"],
+        "antonyms": ["idealistic", "dogmatic", "impractical"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "practical",
+        "distinction": "Practical can describe everyday objects (practical shoes); pragmatic describes decision-making, policies, and mindsets that weigh real outcomes."
+      }
+    ],
+    "collocations": [
+      "pragmatic approach",
+      "pragmatic solution",
+      "pragmatic compromise",
+      "pragmatic mindset"
+    ],
+    "etymology": {
+      "originLanguage": "Greek",
+      "rootBreakdown": "pragma (deed, affair) from prassein (to do)",
+      "story": "Rooted in the Greek word for active business or state affairs, later adopted by American philosophers for judging ideas by their results."
+    },
+    "wordFamily": ["pragmatism", "pragmatist", "pragmatically"],
+    "source": "Curated"
+  },
+  {
+    "word": "resilient",
+    "phoneticUS": "/rɪˈzɪl.jənt/",
+    "phoneticUK": "/rɪˈzɪl.i.ənt/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C1",
+    "deck": "C1–C2 Core",
+    "senses": [
+      {
+        "id": "resilient-adj-1",
+        "partOfSpeech": "adjective",
+        "register": "neutral",
+        "definition": "Able to withstand or recover quickly from difficult conditions, shocks, or setbacks.",
+        "learnerParaphrase": "Bouncing back into shape instead of breaking under pressure.",
+        "examples": [
+          "Local supply chains proved far more resilient than analysts had predicted.",
+          "Consistent daily habits build a resilient vocabulary that survives long breaks."
+        ],
+        "synonyms": ["adaptable", "hardy", "buoyant", "robust"],
+        "antonyms": ["fragile", "brittle", "vulnerable"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "robust",
+        "distinction": "Robust emphasizes strength that resists damage in the first place; resilient highlights the capacity to absorb a shock and bounce back."
+      }
+    ],
+    "collocations": [
+      "resilient system",
+      "remarkably resilient",
+      "build resilience",
+      "resilient economy"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "re- (back) + salire (to leap, spring)",
+      "story": "Literally 'leaping back', originally used in physics to describe elastic materials springing back after compression."
+    },
+    "wordFamily": ["resilience", "resiliency", "resiliently"],
+    "source": "Curated"
+  },
+  {
+    "word": "ambivalent",
+    "phoneticUS": "/æmˈbɪv.ə.lənt/",
+    "phoneticUK": "/æmˈbɪv.ə.lənt/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C1",
+    "deck": "C1–C2 Core",
+    "senses": [
+      {
+        "id": "ambivalent-adj-1",
+        "partOfSpeech": "adjective",
+        "register": "formal",
+        "definition": "Having mixed feelings or contradictory ideas about someone or something at the same time.",
+        "learnerParaphrase": "Pulled strongly in two opposite directions — not indifferent, but torn.",
+        "examples": [
+          "Many residents felt ambivalent about the new rail line: eager for speed yet worried about noise.",
+          "She remained deeply ambivalent about leaving academia for industry."
+        ],
+        "synonyms": ["conflicted", "torn", "uncertain", "divided"],
+        "antonyms": ["decisive", "resolute", "unequivocal"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "indifferent",
+        "distinction": "A classic C1 trap: indifferent means you do not care either way, whereas ambivalent means you care strongly with conflicting positive and negative feelings."
+      }
+    ],
+    "collocations": [
+      "feel ambivalent about",
+      "ambivalent attitude",
+      "deeply ambivalent",
+      "ambivalent relationship"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "ambi- (both) + valere (to be strong)",
+      "story": "Coined in 1910 by Swiss psychiatrist Eugen Bleuler to describe two equally strong, opposing emotional forces."
+    },
+    "wordFamily": ["ambivalence", "ambivalently"],
+    "source": "Curated"
+  },
+  {
+    "word": "candid",
+    "phoneticUS": "/ˈkæn.dɪd/",
+    "phoneticUK": "/ˈkæn.dɪd/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C1",
+    "deck": "C1–C2 Core",
+    "senses": [
+      {
+        "id": "candid-adj-1",
+        "partOfSpeech": "adjective",
+        "register": "neutral",
+        "definition": "Truthful and straightforward; speaking openly without hiding uncomfortable facts.",
+        "learnerParaphrase": "Refreshingly honest and direct, without sugarcoating or polite evasion.",
+        "examples": [
+          "I appreciate your candid feedback on the early draft before we publish it.",
+          "In a candid interview, the founder admitted the initial launch missed the mark."
+        ],
+        "synonyms": ["frank", "forthright", "outspoken", "unvarnished"],
+        "antonyms": ["evasive", "guarded", "disingenuous"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "blunt",
+        "distinction": "Blunt can imply insensitivity or abruptness; candid usually carries warmth and constructive honesty."
+      }
+    ],
+    "collocations": [
+      "candid feedback",
+      "candid conversation",
+      "be completely candid",
+      "candid assessment"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "candidus (bright white, pure, sincere)",
+      "story": "In ancient Rome, political candidates wore chalk-whitened togas (toga candida) to symbolize openness and purity — giving us both candidate and candid."
+    },
+    "wordFamily": ["candidly", "candor", "candidness"],
+    "source": "Curated"
+  },
+  {
+    "word": "lucid",
+    "phoneticUS": "/ˈluː.sɪd/",
+    "phoneticUK": "/ˈluː.sɪd/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C1",
+    "deck": "C1–C2 Core",
+    "senses": [
+      {
+        "id": "lucid-adj-1",
+        "partOfSpeech": "adjective",
+        "register": "formal",
+        "definition": "Expressed clearly and effortlessly easy to understand; showing clear, rational thought.",
+        "learnerParaphrase": "Crystal clear — turning a knotty idea into effortless light.",
+        "examples": [
+          "She wrote a remarkably lucid introduction to quantum error correction.",
+          "Even after a twelve-hour flight, his reasoning stayed sharp and lucid."
+        ],
+        "synonyms": ["clear", "coherent", "pellucid", "intelligible"],
+        "antonyms": ["obscure", "muddled", "opaque"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "cogent",
+        "distinction": "Lucid praises clarity and readability; cogent goes further to say the argument is also logically compelling and persuasive."
+      }
+    ],
+    "collocations": [
+      "lucid explanation",
+      "lucid prose",
+      "lucid account",
+      "lucid interval"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "lucidus (full of light) from lux (light)",
+      "story": "Shares the light root lux with illuminate, elucidate, and translucent."
+    },
+    "wordFamily": ["lucidity", "lucidly", "elucidate"],
+    "source": "Curated"
+  },
+  {
+    "word": "corroborate",
+    "phoneticUS": "/kəˈrɑː.bə.reɪt/",
+    "phoneticUK": "/kəˈrɒb.ə.reɪt/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C2",
+    "deck": "Academic & Rhetoric",
+    "senses": [
+      {
+        "id": "corroborate-v-1",
+        "partOfSpeech": "verb",
+        "register": "formal",
+        "definition": "To confirm or give independent support to a statement, theory, or finding.",
+        "learnerParaphrase": "To back up an existing claim with a second, independent piece of evidence.",
+        "examples": [
+          "Ice-core samples corroborate the historical records of a severe volcanic winter.",
+          "Two independent witnesses were able to corroborate the researcher's timeline."
+        ],
+        "synonyms": ["substantiate", "confirm", "verify", "bolster"],
+        "antonyms": ["contradict", "refute", "undermine"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "substantiate",
+        "distinction": "Substantiate means proving a claim with solid evidence on its own; corroborate specifically means adding independent confirmation to evidence already given."
+      }
+    ],
+    "collocations": [
+      "corroborate a claim",
+      "corroborating evidence",
+      "corroborate findings",
+      "independently corroborate"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "com- (completely) + roborare (to strengthen, from robur 'oak')",
+      "story": "Literally 'to make strong as oak' — the same root behind robust."
+    },
+    "wordFamily": ["corroboration", "corroborative"],
+    "source": "Curated"
+  },
+  {
+    "word": "substantiate",
+    "phoneticUS": "/səbˈstæn.ʃi.eɪt/",
+    "phoneticUK": "/səbˈstæn.ʃi.eɪt/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C1",
+    "deck": "Academic & Rhetoric",
+    "senses": [
+      {
+        "id": "substantiate-v-1",
+        "partOfSpeech": "verb",
+        "register": "formal",
+        "definition": "To provide concrete evidence to prove the truth of a claim or allegation.",
+        "learnerParaphrase": "To give an assertion real substance instead of leaving it as mere speculation.",
+        "examples": [
+          "The report failed to substantiate its bold claims with reproducible data.",
+          "Peer reviewers asked the authors to substantiate the causal link more rigorously."
+        ],
+        "synonyms": ["corroborate", "validate", "prove", "document"],
+        "antonyms": ["disprove", "refute", "debunk"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "corroborate",
+        "distinction": "You substantiate your own hypothesis with proof; another study later corroborates your results."
+      }
+    ],
+    "collocations": [
+      "substantiate a claim",
+      "substantiate an allegation",
+      "unsubstantiated rumor",
+      "fully substantiate"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "sub- (under) + stare (to stand) -> substantia (essence, substance)",
+      "story": "Originally meant 'to give material form to'; in modern rhetoric it means giving solid evidentiary weight to words."
+    },
+    "wordFamily": ["substantiation", "unsubstantiated", "substantial"],
+    "source": "Curated"
+  },
+  {
+    "word": "elucidate",
+    "phoneticUS": "/ɪˈluː.sɪ.deɪt/",
+    "phoneticUK": "/ɪˈluː.sɪ.deɪt/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C2",
+    "deck": "Academic & Rhetoric",
+    "senses": [
+      {
+        "id": "elucidate-v-1",
+        "partOfSpeech": "verb",
+        "register": "formal",
+        "definition": "To make something complex or obscure clear by explaining it thoroughly.",
+        "learnerParaphrase": "To shine light into a confusing topic until its structure becomes unmistakable.",
+        "examples": [
+          "Recent imaging techniques have helped elucidate the mechanism behind memory consolidation.",
+          "Could you elucidate how this policy differs from last year's framework?"
+        ],
+        "synonyms": ["clarify", "illuminate", "explicate", "expound"],
+        "antonyms": ["obfuscate", "muddy", "confuse"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "clarify",
+        "distinction": "Clarify works in everyday conversation (clarify a meeting time); elucidate is elevated and suits scholarly, technical, or philosophical explanations."
+      }
+    ],
+    "collocations": [
+      "elucidate a mechanism",
+      "elucidate the relationship",
+      "further elucidate",
+      "elucidate a point"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "e- (out) + lucidus (bright, clear)",
+      "story": "Directly linked to lucid: to bring something out into the light."
+    },
+    "wordFamily": ["elucidation", "lucid"],
+    "source": "Curated"
+  },
+  {
+    "word": "obfuscate",
+    "phoneticUS": "/ˈɑːb.fʌs.keɪt/",
+    "phoneticUK": "/ˈɒb.fʌs.keɪt/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C2",
+    "deck": "Academic & Rhetoric",
+    "senses": [
+      {
+        "id": "obfuscate-v-1",
+        "partOfSpeech": "verb",
+        "register": "formal",
+        "definition": "To render obscure, unclear, or unintelligible, especially deliberately to hide the truth.",
+        "learnerParaphrase": "To throw fog over an issue with jargon or complexity so people lose track of what is really happening.",
+        "examples": [
+          "Dense legalese is often used to obfuscate unfavorable terms in consumer contracts.",
+          "Overly ornate prose tends to obfuscate rather than illuminate an argument."
+        ],
+        "synonyms": ["obscure", "muddy", "cloud", "bewilder"],
+        "antonyms": ["elucidate", "clarify", "demystify"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "obscure",
+        "distinction": "Obscure can happen accidentally (clouds obscure the peak); obfuscate almost always implies deliberate evasion or needless complexity."
+      }
+    ],
+    "collocations": [
+      "obfuscate the truth",
+      "obfuscate the issue",
+      "deliberately obfuscate",
+      "code obfuscation"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "ob- (over) + fuscare (to darken, from fuscus 'dark')",
+      "story": "Literally 'to darken over', forming a neat etymological contrast with elucidate ('to bring to light')."
+    },
+    "wordFamily": ["obfuscation", "obfuscatory"],
+    "source": "Curated"
+  },
+  {
+    "word": "ameliorate",
+    "phoneticUS": "/əˈmiː.li.ə.reɪt/",
+    "phoneticUK": "/əˈmiː.li.ə.reɪt/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C2",
+    "deck": "Academic & Rhetoric",
+    "senses": [
+      {
+        "id": "ameliorate-v-1",
+        "partOfSpeech": "verb",
+        "register": "formal",
+        "definition": "To make something bad, painful, or unsatisfactory noticeably better.",
+        "learnerParaphrase": "To actively improve an already difficult or flawed situation.",
+        "examples": [
+          "Expanded green canopies can significantly ameliorate urban heat islands.",
+          "Targeted scholarships were introduced to ameliorate regional gaps in higher education."
+        ],
+        "synonyms": ["alleviate", "mitigate", "improve", "ease"],
+        "antonyms": ["exacerbate", "aggravate", "worsen"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "mitigate",
+        "distinction": "Mitigate means reducing the severity of harm or risk (mitigate climate risk); ameliorate means improving an existing bad condition (ameliorate living conditions)."
+      }
+    ],
+    "collocations": [
+      "ameliorate conditions",
+      "ameliorate the effects",
+      "ameliorate poverty",
+      "ameliorate suffering"
+    ],
+    "etymology": {
+      "originLanguage": "Latin / French",
+      "rootBreakdown": "ad- (to) + melior (better)",
+      "story": "From French améliorer, built on Latin melior ('better'), the same root behind meliorism."
+    },
+    "wordFamily": ["amelioration", "ameliorative"],
+    "source": "Curated"
+  },
+  {
+    "word": "mitigate",
+    "phoneticUS": "/ˈmɪt.ɪ.ɡeɪt/",
+    "phoneticUK": "/ˈmɪt.ɪ.ɡeɪt/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C1",
+    "deck": "Academic & Rhetoric",
+    "senses": [
+      {
+        "id": "mitigate-v-1",
+        "partOfSpeech": "verb",
+        "register": "formal",
+        "definition": "To make something harmful, unpleasant, or severe less intense or serious.",
+        "learnerParaphrase": "To cushion the blow or lower the risk, even if the underlying threat cannot be eliminated completely.",
+        "examples": [
+          "Diversifying suppliers helps mitigate the impact of sudden shipping disruptions.",
+          "The court weighed several mitigating circumstances before issuing a sentence."
+        ],
+        "synonyms": ["alleviate", "lessen", "temper", "ameliorate"],
+        "antonyms": ["exacerbate", "intensify", "aggravate"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "ameliorate",
+        "distinction": "You mitigate a negative force, risk, or penalty; you ameliorate a poor state of affairs."
+      }
+    ],
+    "collocations": [
+      "mitigate risk",
+      "mitigate the impact",
+      "mitigating circumstances",
+      "mitigate climate change"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "mitis (mild, soft) + agere (to make)",
+      "story": "Literally 'to make mild or gentle', originally applied to calming anger or softening harsh laws."
+    },
+    "wordFamily": ["mitigation", "mitigating", "unmitigated"],
+    "source": "Curated"
+  },
+  {
+    "word": "exacerbate",
+    "phoneticUS": "/ɪɡˈzæs.ɚ.beɪt/",
+    "phoneticUK": "/ɪɡˈzæs.ə.beɪt/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C1",
+    "deck": "Academic & Rhetoric",
+    "senses": [
+      {
+        "id": "exacerbate-v-1",
+        "partOfSpeech": "verb",
+        "register": "formal",
+        "definition": "To make an existing problem, bad situation, or negative feeling worse.",
+        "learnerParaphrase": "To pour fuel on an already burning problem.",
+        "examples": [
+          "Prolonged drought has exacerbated water shortages across the agricultural basin.",
+          "Cutting public transit funding will only exacerbate morning traffic congestion."
+        ],
+        "synonyms": ["aggravate", "worsen", "compound", "intensify"],
+        "antonyms": ["ameliorate", "mitigate", "alleviate"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "aggravate",
+        "distinction": "Aggravate can also informally mean 'to annoy a person', whereas exacerbate strictly describes making a situation, symptom, or problem worse."
+      }
+    ],
+    "collocations": [
+      "exacerbate tensions",
+      "exacerbate inequality",
+      "exacerbate a crisis",
+      "further exacerbate"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "ex- (thoroughly) + acerbus (harsh, bitter)",
+      "story": "From the same bitter root as acerbic — making something already harsh even sharper."
+    },
+    "wordFamily": ["exacerbation", "acerbic"],
+    "source": "Curated"
+  },
+  {
+    "word": "cogent",
+    "phoneticUS": "/ˈkoʊ.dʒənt/",
+    "phoneticUK": "/ˈkəʊ.dʒənt/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C2",
+    "deck": "Academic & Rhetoric",
+    "senses": [
+      {
+        "id": "cogent-adj-1",
+        "partOfSpeech": "adjective",
+        "register": "formal",
+        "definition": "Clear, logical, and convincing enough to persuade a critical audience.",
+        "learnerParaphrase": "So tightly reasoned and clear that it practically compels agreement.",
+        "examples": [
+          "She delivered a cogent critique of the survey methodology that reshaped the study.",
+          "Without a cogent rationale, the committee will decline the budget proposal."
+        ],
+        "synonyms": ["compelling", "persuasive", "incisive", "trenchant"],
+        "antonyms": ["specious", "weak", "unconvincing"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "persuasive",
+        "distinction": "Persuasive can rely on emotion or charm; cogent specifically credits crisp logic and intellectual rigor."
+      }
+    ],
+    "collocations": [
+      "cogent argument",
+      "cogent reasoning",
+      "cogent case",
+      "cogent analysis"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "co- (together) + agere (to drive)",
+      "story": "From Latin cogere ('to compel or drive together'), reflecting an argument whose logic drives you to a conclusion."
+    },
+    "wordFamily": ["cogency", "cogently"],
+    "source": "Curated"
+  },
+  {
+    "word": "caveat",
+    "phoneticUS": "/ˈkæv.i.æt/",
+    "phoneticUK": "/ˈkæv.i.æt/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C1",
+    "deck": "Academic & Rhetoric",
+    "senses": [
+      {
+        "id": "caveat-n-1",
+        "partOfSpeech": "noun",
+        "register": "formal",
+        "definition": "A warning or qualifying condition attached to a statement, agreement, or conclusion.",
+        "learnerParaphrase": "An important 'however' or fine-print condition to keep in mind before accepting a conclusion.",
+        "examples": [
+          "The trial results look promising, with one major caveat: the sample size was small.",
+          "Every historical analogy comes with caveats that prevent simple one-to-one predictions."
+        ],
+        "synonyms": ["proviso", "qualification", "stipulation", "caution"],
+        "antonyms": ["guarantee", "unconditional assurance"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "proviso",
+        "distinction": "Proviso usually denotes a formal legal or contractual condition; caveat is broader and fits everyday academic, business, and editorial writing."
+      }
+    ],
+    "collocations": [
+      "important caveat",
+      "with one caveat",
+      "add a caveat",
+      "caveat emptor"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "cavere (to beware) -> caveat ('let him beware')",
+      "story": "Famous from the legal maxim caveat emptor ('let the buyer beware'), entered English as a noun in the 16th century."
+    },
+    "wordFamily": ["caution", "precaution"],
+    "source": "Curated"
+  },
+  {
+    "word": "dichotomy",
+    "phoneticUS": "/daɪˈkɑː.tə.mi/",
+    "phoneticUK": "/daɪˈkɒt.ə.mi/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C2",
+    "deck": "Academic & Rhetoric",
+    "senses": [
+      {
+        "id": "dichotomy-n-1",
+        "partOfSpeech": "noun",
+        "register": "formal",
+        "definition": "A division or sharp contrast between two things that are represented as entirely opposed or mutually exclusive.",
+        "learnerParaphrase": "A clean split into two opposing camps — often challenged as overly black-and-white.",
+        "examples": [
+          "Framing privacy and security as a strict dichotomy overlooks thoughtful engineering designs.",
+          "The novel explores the dichotomy between public duty and private conscience."
+        ],
+        "synonyms": ["division", "polarity", "bifurcation", "contrast"],
+        "antonyms": ["continuity", "synthesis", "spectrum"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "paradox",
+        "distinction": "A paradox is an apparent self-contradiction that may still be true; a dichotomy is a two-way split between opposing categories."
+      }
+    ],
+    "collocations": [
+      "false dichotomy",
+      "sharp dichotomy",
+      "stark dichotomy",
+      "dichotomy between"
+    ],
+    "etymology": {
+      "originLanguage": "Greek",
+      "rootBreakdown": "dikha (in two) + temnein (to cut)",
+      "story": "Literally 'cutting in two', originally used in astronomy to describe the half-lit phase of the Moon."
+    },
+    "wordFamily": ["dichotomous", "dichotomize"],
+    "source": "Curated"
+  },
+  {
+    "word": "perspicacious",
+    "phoneticUS": "/ˌpɝː.spɪˈkeɪ.ʃəs/",
+    "phoneticUK": "/ˌpɜː.spɪˈkeɪ.ʃəs/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C2",
+    "deck": "GRE & Nuance",
+    "senses": [
+      {
+        "id": "perspicacious-adj-1",
+        "partOfSpeech": "adjective",
+        "register": "formal",
+        "definition": "Having a ready insight into and keen understanding of subtle or complex matters.",
+        "learnerParaphrase": "Mentally sharp enough to see straight through surface noise to what truly matters.",
+        "examples": [
+          "Her perspicacious questions exposed the hidden assumption behind the entire forecast.",
+          "A perspicacious editor notices structural flaws long before the final proof."
+        ],
+        "synonyms": ["astute", "discerning", "shrewd", "incisive"],
+        "antonyms": ["obtuse", "oblivious", "myopic"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "perspicuous",
+        "distinction": "A famous GRE pair: perspicacious describes a sharp-minded person, while perspicuous describes crystal-clear speech or writing (close to lucid)."
+      },
+      {
+        "comparedWord": "astute",
+        "distinction": "Astute often implies practical or strategic savvy in business or politics; perspicacious emphasizes penetrating intellectual insight."
+      }
+    ],
+    "collocations": [
+      "perspicacious observer",
+      "perspicacious remark",
+      "perspicacious analysis",
+      "remarkably perspicacious"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "per- (through) + specere (to look)",
+      "story": "Literally 'sharp-sighted, seeing right through', sharing the visual root spec- with perspective and inspect."
+    },
+    "wordFamily": ["perspicacity", "perspicaciously"],
+    "source": "Curated"
+  },
+  {
+    "word": "equivocal",
+    "phoneticUS": "/ɪˈkwɪv.ə.kəl/",
+    "phoneticUK": "/ɪˈkwɪv.ə.kəl/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C2",
+    "deck": "GRE & Nuance",
+    "senses": [
+      {
+        "id": "equivocal-adj-1",
+        "partOfSpeech": "adjective",
+        "register": "formal",
+        "definition": "Open to more than one interpretation; uncertain or deliberately ambiguous to avoid committing to a clear stance.",
+        "learnerParaphrase": "Speaking in a way that keeps two doors open at once, leaving listeners unsure where you stand.",
+        "examples": [
+          "The spokesperson issued an equivocal statement that neither confirmed nor denied the merger.",
+          "Early clinical evidence remained equivocal, prompting a larger follow-up trial."
+        ],
+        "synonyms": ["ambiguous", "evasive", "inconclusive", "noncommittal"],
+        "antonyms": ["unequivocal", "explicit", "unambiguous"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "ambiguous",
+        "distinction": "Ambiguous can be an accidental grammar or wording slip; equivocal often hints at deliberate hedging or mixed scientific evidence."
+      }
+    ],
+    "collocations": [
+      "equivocal answer",
+      "equivocal evidence",
+      "equivocal stance",
+      "unequivocal support"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "aequus (equal) + vox (voice)",
+      "story": "Literally 'having equal voice' — giving equal weight to two different meanings."
+    },
+    "wordFamily": ["equivocate", "equivocation", "unequivocal"],
+    "source": "Curated"
+  },
+  {
+    "word": "magnanimous",
+    "phoneticUS": "/mæɡˈnæn.ɪ.məs/",
+    "phoneticUK": "/mæɡˈnæn.ɪ.məs/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C2",
+    "deck": "GRE & Nuance",
+    "senses": [
+      {
+        "id": "magnanimous-adj-1",
+        "partOfSpeech": "adjective",
+        "register": "formal",
+        "definition": "Generous or forgiving, especially toward a rival or someone less powerful.",
+        "learnerParaphrase": "Big-hearted and gracious — rising above pettiness even when you hold the upper hand.",
+        "examples": [
+          "In a magnanimous gesture after winning the championship, she dedicated the trophy to her rival's comeback.",
+          "True leadership requires being magnanimous in victory and composed in defeat."
+        ],
+        "synonyms": ["generous", "chivalrous", "benevolent", "gracious"],
+        "antonyms": ["petty", "vindictive", "mean-spirited"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "generous",
+        "distinction": "Generous often refers to giving money, time, or praise; magnanimous specifically describes noble forgiveness or grace toward an opponent or defeated rival."
+      }
+    ],
+    "collocations": [
+      "magnanimous gesture",
+      "magnanimous in victory",
+      "magnanimous spirit",
+      "be magnanimous"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "magnus (great) + animus (soul, spirit)",
+      "story": "Literally 'great-souled', translating Aristotle's ideal of megalopsychia."
+    },
+    "wordFamily": ["magnanimity", "magnanimously"],
+    "source": "Curated"
+  },
+  {
+    "word": "laconic",
+    "phoneticUS": "/ləˈkɑː.nɪk/",
+    "phoneticUK": "/ləˈkɒn.ɪk/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C2",
+    "deck": "GRE & Nuance",
+    "senses": [
+      {
+        "id": "laconic-adj-1",
+        "partOfSpeech": "adjective",
+        "register": "formal",
+        "definition": "Using very few words; concisely expressive to the point of sounding dry or mysterious.",
+        "learnerParaphrase": "Saying a lot with almost no words — crisp, dry, and famously brief.",
+        "examples": [
+          "When asked whether the climb was dangerous, the guide gave a laconic reply: 'Only if you rush.'",
+          "His laconic prose leaves readers to fill in the emotional weight between sentences."
+        ],
+        "synonyms": ["terse", "succinct", "concise", "pithy"],
+        "antonyms": ["verbose", "loquacious", "garrulous"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "terse",
+        "distinction": "Terse can sound clipped or mildly irritated; laconic often carries cool wit, composure, or deliberate understatement."
+      },
+      {
+        "comparedWord": "succinct",
+        "distinction": "Succinct praises clear efficiency in writing; laconic describes a person's notably sparing style of speech."
+      }
+    ],
+    "collocations": [
+      "laconic reply",
+      "laconic wit",
+      "laconic style",
+      "laconic remark"
+    ],
+    "etymology": {
+      "originLanguage": "Greek",
+      "rootBreakdown": "Lakōnikos (of Laconia, the region of Sparta)",
+      "story": "When Philip II of Macedon threatened Sparta: 'If I invade Laconia, I will raze it,' the Spartans allegedly replied with a single word: 'If.'"
+    },
+    "wordFamily": ["laconically"],
+    "source": "Curated"
+  },
+  {
+    "word": "loquacious",
+    "phoneticUS": "/loʊˈkweɪ.ʃəs/",
+    "phoneticUK": "/ləˈkweɪ.ʃəs/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C2",
+    "deck": "GRE & Nuance",
+    "senses": [
+      {
+        "id": "loquacious-adj-1",
+        "partOfSpeech": "adjective",
+        "register": "formal",
+        "definition": "Tending to talk a great deal; fond of lively, extended conversation.",
+        "learnerParaphrase": "Endlessly chatty — always ready with another story or remark.",
+        "examples": [
+          "Usually reserved at work, he became surprisingly loquacious whenever architecture came up.",
+          "Our loquacious taxi driver narrated the history of every bridge we crossed."
+        ],
+        "synonyms": ["talkative", "voluble", "garrulous", "chatty"],
+        "antonyms": ["laconic", "taciturn", "reticent"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "garrulous",
+        "distinction": "Garrulous implies rambling endlessly about trivial matters; loquacious is lighter and often describes an engagingly talkative companion."
+      }
+    ],
+    "collocations": [
+      "loquacious host",
+      "loquacious companion",
+      "become loquacious",
+      "loquacious manner"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "loqui (to speak) + -acious (inclined to)",
+      "story": "Shares the speech root loqu- with eloquent, soliloquy, and colloquial."
+    },
+    "wordFamily": ["loquacity", "loquaciously", "eloquent"],
+    "source": "Curated"
+  },
+  {
+    "word": "taciturn",
+    "phoneticUS": "/ˈtæs.ɪ.tɝːn/",
+    "phoneticUK": "/ˈtæs.ɪ.tɜːn/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C2",
+    "deck": "GRE & Nuance",
+    "senses": [
+      {
+        "id": "taciturn-adj-1",
+        "partOfSpeech": "adjective",
+        "register": "formal",
+        "definition": "Habitually reserved or uncommunicative in speech; saying very little by temperament.",
+        "learnerParaphrase": "Naturally quiet and sparing with words — someone who prefers silence over small talk.",
+        "examples": [
+          "The taciturn craftsman let the precision of his joinery speak for him.",
+          "Behind his taciturn exterior lay a sharp sense of humor."
+        ],
+        "synonyms": ["reticent", "reserved", "uncommunicative", "laconic"],
+        "antonyms": ["loquacious", "garrulous", "effusive"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "reticent",
+        "distinction": "Reticent means reluctant to reveal feelings or information about a specific topic; taciturn describes a person's general habit of speaking very little."
+      }
+    ],
+    "collocations": [
+      "taciturn nature",
+      "taciturn figure",
+      "taciturn demeanor",
+      "by nature taciturn"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "tacitus (silent) from tacere (to be silent)",
+      "story": "Close cousin of tacit ('understood without being spoken aloud')."
+    },
+    "wordFamily": ["taciturnity", "tacit"],
+    "source": "Curated"
+  },
+  {
+    "word": "fastidious",
+    "phoneticUS": "/fæˈstɪd.i.əs/",
+    "phoneticUK": "/fæˈstɪd.i.əs/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C2",
+    "deck": "GRE & Nuance",
+    "senses": [
+      {
+        "id": "fastidious-adj-1",
+        "partOfSpeech": "adjective",
+        "register": "formal",
+        "definition": "Very attentive to and concerned about accuracy, cleanliness, and tiny details; hard to please.",
+        "learnerParaphrase": "Exacting about the smallest details — noticing a misaligned pixel or a slight off-note immediately.",
+        "examples": [
+          "The typographer was fastidious about kerning every headline by hand.",
+          "Her fastidious note-taking made reconstructing the decade-old experiment effortless."
+        ],
+        "synonyms": ["meticulous", "scrupulous", "punctilious", "exacting"],
+        "antonyms": ["sloppy", "careless", "slipshod"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "meticulous",
+        "distinction": "Meticulous is almost always complimentary (admirable thoroughness); fastidious can be admiring or gently critical when someone is overly fussy."
+      }
+    ],
+    "collocations": [
+      "fastidious attention to detail",
+      "fastidious editor",
+      "fastidious standards",
+      "fastidious care"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "fastidium (loathing, squeamishness)",
+      "story": "Originally meant 'easily disgusted or disdainful', softening over centuries into 'showing refined, exacting care'."
+    },
+    "wordFamily": ["fastidiously", "fastidiousness"],
+    "source": "Curated"
+  },
+  {
+    "word": "specious",
+    "phoneticUS": "/ˈspiː.ʃəs/",
+    "phoneticUK": "/ˈspiː.ʃəs/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C2",
+    "deck": "GRE & Nuance",
+    "senses": [
+      {
+        "id": "specious-adj-1",
+        "partOfSpeech": "adjective",
+        "register": "formal",
+        "definition": "Superficially plausible and attractive, but actually wrong or logically flawed upon closer inspection.",
+        "learnerParaphrase": "Sounds smart and convincing at first glance, yet collapses the moment you test it.",
+        "examples": [
+          "The ad relied on a specious comparison that ignored differences in battery capacity.",
+          "Critics quickly dismantled his specious claim that correlation proved causation."
+        ],
+        "synonyms": ["fallacious", "misleading", "spurious", "plausible-sounding"],
+        "antonyms": ["cogent", "sound", "valid"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "spurious",
+        "distinction": "Spurious means false, forged, or not genuine (a spurious correlation or signature); specious highlights that a false argument looks deceptively appealing."
+      }
+    ],
+    "collocations": [
+      "specious argument",
+      "specious reasoning",
+      "specious claim",
+      "specious logic"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "species (appearance, beauty) + -ous",
+      "story": "Once meant 'handsome or fair to look upon', before shifting to mean 'merely showy on the outside, hollow inside'."
+    },
+    "wordFamily": ["speciously", "speciousness"],
+    "source": "Curated"
+  },
+  {
+    "word": "alacrity",
+    "phoneticUS": "/əˈlæk.rə.ti/",
+    "phoneticUK": "/əˈlæk.rə.ti/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C2",
+    "deck": "GRE & Nuance",
+    "senses": [
+      {
+        "id": "alacrity-n-1",
+        "partOfSpeech": "noun",
+        "register": "formal",
+        "definition": "Brisk and cheerful readiness; eager promptness in responding.",
+        "learnerParaphrase": "Jumping at an opportunity with both speed and genuine enthusiasm.",
+        "examples": [
+          "She accepted the fellowship invitation with alacrity.",
+          "The volunteers responded with surprising alacrity when the call for translators went out."
+        ],
+        "synonyms": ["eagerness", "readiness", "promptness", "zeal"],
+        "antonyms": ["reluctance", "apathy", "hesitation"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "haste",
+        "distinction": "Haste implies rushing and risking mistakes; alacrity blends prompt speed with upbeat willingness."
+      }
+    ],
+    "collocations": [
+      "with alacrity",
+      "accept with alacrity",
+      "respond with alacrity",
+      "surprising alacrity"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "alacer (lively, brisk, eager)",
+      "story": "Also the ancestor of the musical direction allegro ('brisk and lively')."
+    },
+    "wordFamily": ["allegro"],
+    "source": "Curated"
+  },
+  {
+    "word": "sanguine",
+    "phoneticUS": "/ˈsæŋ.ɡwɪn/",
+    "phoneticUK": "/ˈsæŋ.ɡwɪn/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C2",
+    "deck": "GRE & Nuance",
+    "senses": [
+      {
+        "id": "sanguine-adj-1",
+        "partOfSpeech": "adjective",
+        "register": "formal",
+        "definition": "Optimistic or calmly confident, especially in a challenging or uncertain situation.",
+        "learnerParaphrase": "Steadily hopeful even when the odds look tough.",
+        "examples": [
+          "Despite the quarterly dip, the CFO remained sanguine about long-term adoption.",
+          "Few historians are sanguine about quick resolutions to entrenched border disputes."
+        ],
+        "synonyms": ["optimistic", "buoyant", "hopeful", "confident"],
+        "antonyms": ["pessimistic", "despondent", "gloomy"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "optimistic",
+        "distinction": "Optimistic works anywhere; sanguine specifically implies keeping a calm, rosy confidence in the face of clear difficulty or skepticism."
+      }
+    ],
+    "collocations": [
+      "remain sanguine about",
+      "sanguine outlook",
+      "less sanguine",
+      "sanguine view"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "sanguis (blood)",
+      "story": "In medieval humorism, people with a dominant blood humor were believed to have rosy cheeks and a cheerful, hopeful temperament."
+    },
+    "wordFamily": ["sanguinely", "sanguinity"],
+    "source": "Curated"
+  },
+  {
+    "word": "underscore",
+    "phoneticUS": "/ˌʌn.dɚˈskɔːr/",
+    "phoneticUK": "/ˌʌn.dəˈskɔːr/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C1",
+    "deck": "Idiomatic & Register",
+    "senses": [
+      {
+        "id": "underscore-v-1",
+        "partOfSpeech": "verb",
+        "register": "editorial",
+        "definition": "To emphasize or show the importance of something clearly.",
+        "learnerParaphrase": "Literally drawing a line underneath an idea so nobody misses how crucial it is.",
+        "examples": [
+          "The outage underscored the need for offline-first design in learning tools.",
+          "Recent archaeological finds underscore how interconnected ancient trade routes were."
+        ],
+        "synonyms": ["emphasize", "highlight", "accentuate", "reinforce"],
+        "antonyms": ["downplay", "minimize", "understate"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "highlight",
+        "distinction": "Highlight draws visual or editorial attention to a fact; underscore emphasizes why that fact proves a deeper point or urgency."
+      }
+    ],
+    "collocations": [
+      "underscore the importance",
+      "underscore the need",
+      "starkly underscore",
+      "underscore a point"
+    ],
+    "etymology": {
+      "originLanguage": "English",
+      "rootBreakdown": "under- + score (to cut a line or mark)",
+      "story": "Originally meant drawing a physical line under written text; by the late 19th century it became a staple verb in journalism and essays."
+    },
+    "wordFamily": ["underscored", "underscoring"],
+    "source": "Curated"
+  },
+  {
+    "word": "watershed",
+    "phoneticUS": "/ˈwɔː.t̬ɚ.ʃed/",
+    "phoneticUK": "/ˈwɔː.tə.ʃed/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C1",
+    "deck": "Idiomatic & Register",
+    "senses": [
+      {
+        "id": "watershed-n-1",
+        "partOfSpeech": "noun",
+        "register": "figurative",
+        "definition": "A turning point or historic event that marks a decisive change in direction.",
+        "learnerParaphrase": "A dividing ridge in history — once you cross it, everything flows a new way.",
+        "examples": [
+          "The release of open-weight models marked a watershed moment for independent researchers.",
+          "That court ruling became a watershed in environmental accountability."
+        ],
+        "synonyms": ["turning point", "milestone", "inflection point", "landmark"],
+        "antonyms": ["continuation", "status quo"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "milestone",
+        "distinction": "A milestone marks steady progress along an existing path; a watershed marks a decisive shift that changes the direction of what follows."
+      }
+    ],
+    "collocations": [
+      "watershed moment",
+      "historic watershed",
+      "reach a watershed",
+      "cultural watershed"
+    ],
+    "etymology": {
+      "originLanguage": "English / German",
+      "rootBreakdown": "water + shed (parting, ridge — from Old English scead 'division')",
+      "story": "A literal mountain ridge dividing two river basins: rain falling on one side flows to a different ocean than rain on the other."
+    },
+    "wordFamily": [],
+    "source": "Curated"
+  },
+  {
+    "word": "silver lining",
+    "phoneticUS": "/ˌsɪl.vɚ ˈlaɪ.nɪŋ/",
+    "phoneticUK": "/ˌsɪl.və ˈlaɪ.nɪŋ/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "B2",
+    "deck": "Idiomatic & Register",
+    "senses": [
+      {
+        "id": "silver-lining-n-1",
+        "partOfSpeech": "noun",
+        "register": "idiomatic",
+        "definition": "A comforting or hopeful aspect hidden inside an otherwise negative or difficult situation.",
+        "learnerParaphrase": "The bright edge of an otherwise dark cloud — an unexpected upside to bad news.",
+        "examples": [
+          "The flight delay was frustrating, though the silver lining was finishing the entire novel at the gate.",
+          "Even in a challenging restructuring, the team found a silver lining in clearer ownership."
+        ],
+        "synonyms": ["bright side", "upside", "consolation"],
+        "antonyms": ["drawback", "downside"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "upside",
+        "distinction": "Upside is brisk and analytical (used in finance or strategy); silver lining is warmer and emotional, framing hope amid disappointment."
+      }
+    ],
+    "collocations": [
+      "find a silver lining",
+      "every cloud has a silver lining",
+      "unexpected silver lining"
+    ],
+    "etymology": {
+      "originLanguage": "English",
+      "rootBreakdown": "Poetic metaphor coined by John Milton (1634)",
+      "story": "Comes from Milton's Comus: 'Was I deceived, or did a sable cloud turn forth her silver lining on the night?'"
+    },
+    "wordFamily": [],
+    "source": "Curated"
+  },
+  {
+    "word": "temper",
+    "phoneticUS": "/ˈtem.pɚ/",
+    "phoneticUK": "/ˈtem.pə/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C1",
+    "deck": "Idiomatic & Register",
+    "senses": [
+      {
+        "id": "temper-v-1",
+        "partOfSpeech": "verb",
+        "register": "formal",
+        "definition": "To act as a neutralizing or moderating force on something extreme, such as enthusiasm, criticism, or expectations.",
+        "learnerParaphrase": "To dial something back slightly with a balancing ingredient so it stays measured and resilient.",
+        "examples": [
+          "Analysts urged investors to temper their expectations ahead of the earnings call.",
+          "Her sharp critique was tempered by genuine admiration for the team's ambition."
+        ],
+        "synonyms": ["moderate", "soften", "mitigate", "restrain"],
+        "antonyms": ["inflame", "intensify", "amplify"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "dampen",
+        "distinction": "Dampen weakens energy or enthusiasm; temper balances an extreme force with wisdom or restraint, like tempering steel to make it strong without brittleness."
+      }
+    ],
+    "collocations": [
+      "temper expectations",
+      "temper justice with mercy",
+      "temper enthusiasm",
+      "tempered by"
+    ],
+    "etymology": {
+      "originLanguage": "Latin",
+      "rootBreakdown": "temperare (to mingle in due proportion, regulate)",
+      "story": "In metallurgy, heating and cooling steel in exact proportion tempers it — giving it toughness instead of fragility."
+    },
+    "wordFamily": ["temperate", "temperament", "tempered"],
+    "source": "Curated"
+  },
+  {
+    "word": "double-edged",
+    "phoneticUS": "/ˌdʌb.əlˈedʒd/",
+    "phoneticUK": "/ˌdʌb.əlˈedʒd/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C1",
+    "deck": "Idiomatic & Register",
+    "senses": [
+      {
+        "id": "double-edged-adj-1",
+        "partOfSpeech": "adjective",
+        "register": "idiomatic",
+        "definition": "Having or capable of having both favorable and unfavorable consequences at the same time.",
+        "learnerParaphrase": "A gift that cuts both ways — helping you with one edge while risking harm with the other.",
+        "examples": [
+          "Instant translation tools are double-edged: convenient on vacation, yet tempting enough to stall deep fluency.",
+          "A double-edged compliment leaves you wondering whether you were praised or teased."
+        ],
+        "synonyms": ["two-sided", "ambiguous", "mixed"],
+        "antonyms": ["unalloyed", "purely beneficial"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "ambivalent",
+        "distinction": "People feel ambivalent; tools, policies, or remarks are double-edged when they carry both benefit and risk."
+      }
+    ],
+    "collocations": [
+      "double-edged sword",
+      "double-edged compliment",
+      "double-edged benefit",
+      "prove double-edged"
+    ],
+    "etymology": {
+      "originLanguage": "English",
+      "rootBreakdown": "double + edge (blade sharpened on both sides)",
+      "story": "A sword sharpened on both edges can strike powerfully in either direction — or accidentally cut the person wielding it."
+    },
+    "wordFamily": [],
+    "source": "Curated"
+  },
+  {
+    "word": "bellwether",
+    "phoneticUS": "/ˈbel.weð.ɚ/",
+    "phoneticUK": "/ˈbel.weð.ə/",
+    "audioURLUS": null,
+    "audioURLUK": null,
+    "cefr": "C2",
+    "deck": "Idiomatic & Register",
+    "senses": [
+      {
+        "id": "bellwether-n-1",
+        "partOfSpeech": "noun",
+        "register": "editorial",
+        "definition": "A person, organization, or trend that serves as an early indicator of how a wider field or market will move.",
+        "learnerParaphrase": "A trendsetter or early signal — watch where it goes to predict where everyone else will follow.",
+        "examples": [
+          "Semiconductor orders are widely watched as a bellwether for global industrial demand.",
+          "That swing district has served as a political bellwether for four decades."
+        ],
+        "synonyms": ["indicator", "barometer", "harbinger", "forerunner"],
+        "antonyms": ["laggard", "follower"]
+      }
+    ],
+    "nuances": [
+      {
+        "comparedWord": "barometer",
+        "distinction": "A barometer measures current mood or pressure; a bellwether leads the pack and signals the direction of future movement."
+      }
+    ],
+    "collocations": [
+      "economic bellwether",
+      "bellwether stock",
+      "political bellwether",
+      "serve as a bellwether"
+    ],
+    "etymology": {
+      "originLanguage": "Middle English",
+      "rootBreakdown": "bell + wether (a male sheep)",
+      "story": "Shepherds hung a bell around the neck of the lead sheep (the wether) so the flock — and shepherd — could track where the herd was heading."
+    },
+    "wordFamily": [],
+    "source": "Curated"
+  }
+]
